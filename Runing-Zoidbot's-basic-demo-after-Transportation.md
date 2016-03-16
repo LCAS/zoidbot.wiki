@@ -8,8 +8,8 @@ first check the `./baxter.sh` script is working properly, this can be done by ru
     * `rosrun zoidbot_tools start.sh`
 
 * to run skeleton tracker (remember to run `cd ~/baxter_ws; ./baxter.sh` on each terminal):
-    * `roslaunch zoidbot_tools camera.launch`
-    * `rosrun openni_tracker openni_tracker _camera_frame_id:=xtion_camera_depth_frame`
+    * in a new terminal run: `roslaunch zoidbot_tools camera.launch`
+    * in a new terminal run: `rosrun openni_tracker openni_tracker _camera_frame_id:=xtion_camera_depth_frame`
     * *note*: to create new windows on tmux: `Ctrl+b + c`
     * *note2*: to split a window on tmux: `Ctrl+b + "` or `Ctrl+b + %`
 
