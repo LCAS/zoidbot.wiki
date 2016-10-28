@@ -1,3 +1,5 @@
+# DEPRECATED: Update coming soon...
+
 first check the `./baxter.sh` script is working properly, this can be done by running it and then running `rviz`. If something is not working check *your_ip* field in the `baxter.sh` script.
 
 * if arms are *tucked in* (in transportation mode) run: 
