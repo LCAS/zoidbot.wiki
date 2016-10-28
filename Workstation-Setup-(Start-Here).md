@@ -1,10 +1,10 @@
 #Introduction
 
-Following this guide will help you set up your workstation in order to interact with ~~Baxter~~ Zoidbot. 
-Zoidbot should already be set up and ready to connect to and is currently running [ROS Indigo.](http://wiki.ros.org/indigo) If this is not the case please follow [this guide (coming soon)](#) to set up Baxter.
+Following this guide will help you set up your workstation in order to interact with Baxter. 
+Baxter should already be set up and ready to connect to and is currently running [ROS Indigo.](http://wiki.ros.org/indigo) If this is not the case please follow [this guide (coming soon)](#) to set up Baxter.
 
 #Prerequisites
-Your workstation, here after referred to as PC, should be running Ubunutu 14.04 and have ROS Indigo installed. Please follow [these instructions](http://wiki.ros.org/indigo/Installation/Ubuntu) to install ROS.
+Your workstation, should be running Ubunutu 14.04 and have ROS Indigo installed. Please follow [these instructions](http://wiki.ros.org/indigo/Installation/Ubuntu) to install ROS.
 
 #Workstation Setup
 
@@ -37,7 +37,7 @@ $ catkin_make install
 $ wget https://github.com/RethinkRobotics/baxter/raw/master/baxter.sh
 $ chmod u+x baxter.sh
 ```
-This files needs to be modified to have the correct hostname/IP address of both Baxter and the workstation. Baxters network address is his SerialCode.local, which for Zoidbot is **011505p0007.local**. To do this, open the file in your favourite text editor and modify the following lines:
+This files needs to be modified to have the correct hostname/IP address of both Baxter and the workstation. Baxters network address is his SerialCode.local, which for us is **011505p0007.local**. To do this, open the file in your favourite text editor and modify the following lines:
 
 ```
 baxter_hostname="baxter_hostname.local"
