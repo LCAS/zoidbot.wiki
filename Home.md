@@ -1,4 +1,4 @@
-#Welcome to the zoidbot wiki!
+# Welcome to the zoidbot wiki!
 
 ## Using the Robot:
 
